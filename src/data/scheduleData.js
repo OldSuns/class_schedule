@@ -164,10 +164,17 @@ export const scheduleData = [
         courses: [
           {
             name: "眼科学",
-            weeks: [1, 2, 12, 13],
+            weeks: [1, 2, 13],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "眼科学",
+            weeks: [12],
+            group: null,
+            note: { default: "单将成｜晶状体病", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "眼科学",
@@ -232,10 +239,17 @@ export const scheduleData = [
         courses: [
           {
             name: "眼科学",
-            weeks: [1, 2, 12, 13],
+            weeks: [1, 2, 13],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "眼科学",
+            weeks: [12],
+            group: null,
+            note: { default: "单将成｜晶状体病", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "眼科学",
@@ -390,8 +404,8 @@ export const scheduleData = [
             name: "外科学A(Ⅱ)",
             weeks: [12],
             group: null,
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "吴锋锋｜下肢骨、关节损伤（二）", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           }
         ]
       },
@@ -486,8 +500,8 @@ export const scheduleData = [
             name: "外科学A(Ⅱ)",
             weeks: [12],
             group: null,
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "吴锋锋｜下肢骨、关节损伤（二）", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           }
         ]
       },
@@ -667,10 +681,17 @@ export const scheduleData = [
           },
           {
             name: "麻醉学",
-            weeks: [2, 12],
+            weeks: [2],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "麻醉学",
+            weeks: [12],
+            group: null,
+            note: { default: "王钱荣｜麻醉相关并发症及其防治", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "麻醉学",
@@ -721,10 +742,17 @@ export const scheduleData = [
           },
           {
             name: "麻醉学",
-            weeks: [2, 12],
+            weeks: [2],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "麻醉学",
+            weeks: [12],
+            group: null,
+            note: { default: "王钱荣｜麻醉相关并发症及其防治", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "麻醉学",
@@ -881,10 +909,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [12, 14, 16, 17],
+            weeks: [14, 16, 17],
             group: "7班D组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [12],
+            group: "7班D组",
+            note: { default: "柳依滢｜内分泌科见习2", weeks: {} },
+            location: { default: "6号楼7楼607病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -902,10 +937,17 @@ export const scheduleData = [
           },
           {
             name: "外科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "7班C组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学见习",
+            weeks: [12],
+            group: "7班C组",
+            note: { default: "蔡立成｜泌尿系统疾病见习", weeks: {} },
+            location: { default: "7号楼6楼706病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -930,10 +972,17 @@ export const scheduleData = [
           },
           {
             name: "麻醉学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "麻醉学见习",
+            weeks: [12],
+            group: "6班B组",
+            note: { default: "王雅洁｜气管插管喉罩，椎管内麻醉见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心试室3", weeks: {} }
           }
         ]
       },
@@ -970,10 +1019,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [12, 14, 16, 17],
+            weeks: [14, 16, 17],
             group: "7班D组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [12],
+            group: "7班D组",
+            note: { default: "柳依滢｜内分泌科见习2", weeks: {} },
+            location: { default: "6号楼7楼607病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -991,10 +1047,17 @@ export const scheduleData = [
           },
           {
             name: "外科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "7班C组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学见习",
+            weeks: [12],
+            group: "7班C组",
+            note: { default: "蔡立成｜泌尿系统疾病见习", weeks: {} },
+            location: { default: "7号楼6楼706病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -1019,10 +1082,17 @@ export const scheduleData = [
           },
           {
             name: "麻醉学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "麻醉学见习",
+            weeks: [12],
+            group: "6班B组",
+            note: { default: "王雅洁｜气管插管喉罩，椎管内麻醉见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心试室3", weeks: {} }
           }
         ]
       },
@@ -1059,10 +1129,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [12, 14, 16, 17],
+            weeks: [14, 16, 17],
             group: "7班D组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [12],
+            group: "7班D组",
+            note: { default: "柳依滢｜内分泌科见习2", weeks: {} },
+            location: { default: "6号楼7楼607病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1080,10 +1157,17 @@ export const scheduleData = [
           },
           {
             name: "外科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "7班C组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学见习",
+            weeks: [12],
+            group: "7班C组",
+            note: { default: "蔡立成｜泌尿系统疾病见习", weeks: {} },
+            location: { default: "7号楼6楼706病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -1108,10 +1192,17 @@ export const scheduleData = [
           },
           {
             name: "麻醉学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "麻醉学见习",
+            weeks: [12],
+            group: "6班B组",
+            note: { default: "王雅洁｜气管插管喉罩，椎管内麻醉见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心试室3", weeks: {} }
           }
         ]
       },
@@ -1120,10 +1211,17 @@ export const scheduleData = [
         courses: [
           {
             name: "外科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "7班C组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学见习",
+            weeks: [12],
+            group: "7班C组",
+            note: { default: "蔡立成｜泌尿系统疾病见习", weeks: {} },
+            location: { default: "7号楼6楼706病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -1148,10 +1246,17 @@ export const scheduleData = [
           },
           {
             name: "麻醉学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "麻醉学见习",
+            weeks: [12],
+            group: "6班B组",
+            note: { default: "王雅洁｜气管插管喉罩，椎管内麻醉见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心试室3", weeks: {} }
           }
         ]
       },
@@ -1181,10 +1286,17 @@ export const scheduleData = [
         courses: [
           {
             name: "内科学A(Ⅱ)",
-            weeks: [2, 12, 14],
+            weeks: [2, 14],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学A(Ⅱ)",
+            weeks: [12],
+            group: null,
+            note: { default: "曹丹｜白血病", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "内科学A(Ⅱ)",
@@ -1214,10 +1326,17 @@ export const scheduleData = [
         courses: [
           {
             name: "内科学A(Ⅱ)",
-            weeks: [2, 12, 14],
+            weeks: [2, 14],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学A(Ⅱ)",
+            weeks: [12],
+            group: null,
+            note: { default: "曹丹｜白血病", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "内科学A(Ⅱ)",
@@ -1247,10 +1366,17 @@ export const scheduleData = [
         courses: [
           {
             name: "内科学A(Ⅱ)",
-            weeks: [2, 12, 14],
+            weeks: [2, 14],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学A(Ⅱ)",
+            weeks: [12],
+            group: null,
+            note: { default: "曹丹｜白血病", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "内科学A(Ⅱ)",
@@ -1622,8 +1748,8 @@ export const scheduleData = [
             name: "眼科学见习",
             weeks: [12],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "何峰英｜视光学", weeks: {} },
+            location: { default: "5号楼12楼512病区医患沟通室", weeks: {} }
           },
           {
             name: "眼科学见习",
@@ -1648,10 +1774,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班A组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [12],
+            group: "6班A组",
+            note: { default: "张燕｜血液科见习1", weeks: {} },
+            location: { default: "8号楼17楼817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1725,8 +1858,8 @@ export const scheduleData = [
             name: "眼科学见习",
             weeks: [12],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "何峰英｜视光学", weeks: {} },
+            location: { default: "5号楼12楼512病区医患沟通室", weeks: {} }
           },
           {
             name: "眼科学见习",
@@ -1751,10 +1884,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班A组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [12],
+            group: "6班A组",
+            note: { default: "张燕｜血液科见习1", weeks: {} },
+            location: { default: "8号楼17楼817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1835,8 +1975,8 @@ export const scheduleData = [
             name: "眼科学见习",
             weeks: [12],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "何峰英｜视光学", weeks: {} },
+            location: { default: "5号楼12楼512病区医患沟通室", weeks: {} }
           },
           {
             name: "眼科学见习",
@@ -1861,10 +2001,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班A组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [12],
+            group: "6班A组",
+            note: { default: "张燕｜血液科见习1", weeks: {} },
+            location: { default: "8号楼17楼817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1945,8 +2092,8 @@ export const scheduleData = [
             name: "眼科学见习",
             weeks: [12],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "何峰英｜视光学", weeks: {} },
+            location: { default: "5号楼12楼512病区医患沟通室", weeks: {} }
           },
           {
             name: "眼科学见习",
@@ -2312,10 +2459,17 @@ export const scheduleData = [
         courses: [
           {
             name: "内科学A(Ⅱ)",
-            weeks: [12, 13, 15],
+            weeks: [13, 15],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学A(Ⅱ)",
+            weeks: [12],
+            group: null,
+            note: { default: "钟晓敬｜甲状腺功能亢进症", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "麻醉学",
@@ -2380,10 +2534,17 @@ export const scheduleData = [
         courses: [
           {
             name: "内科学A(Ⅱ)",
-            weeks: [12, 13, 15],
+            weeks: [13, 15],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学A(Ⅱ)",
+            weeks: [12],
+            group: null,
+            note: { default: "钟晓敬｜甲状腺功能亢进症", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "麻醉学",
@@ -2645,10 +2806,17 @@ export const scheduleData = [
           },
           {
             name: "眼科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "眼科学见习",
+            weeks: [12],
+            group: "6班B组",
+            note: { default: "马俊杰｜眼科检查", weeks: {} },
+            location: { default: "5号楼12楼512病区医患沟通室", weeks: {} }
           },
           {
             name: "眼科学见习",
@@ -2675,8 +2843,8 @@ export const scheduleData = [
             name: "麻醉学见习",
             weeks: [12],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "童飞｜中心静脉穿刺置管，局部麻醉与神经阻滞见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心试室3", weeks: {} }
           },
           {
             name: "麻醉学见习",
@@ -2748,10 +2916,17 @@ export const scheduleData = [
           },
           {
             name: "眼科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "眼科学见习",
+            weeks: [12],
+            group: "6班B组",
+            note: { default: "马俊杰｜眼科检查", weeks: {} },
+            location: { default: "5号楼12楼512病区医患沟通室", weeks: {} }
           },
           {
             name: "眼科学见习",
@@ -2778,8 +2953,8 @@ export const scheduleData = [
             name: "麻醉学见习",
             weeks: [12],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "童飞｜中心静脉穿刺置管，局部麻醉与神经阻滞见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心试室3", weeks: {} }
           },
           {
             name: "麻醉学见习",
@@ -2851,10 +3026,17 @@ export const scheduleData = [
           },
           {
             name: "眼科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "眼科学见习",
+            weeks: [12],
+            group: "6班B组",
+            note: { default: "马俊杰｜眼科检查", weeks: {} },
+            location: { default: "5号楼12楼512病区医患沟通室", weeks: {} }
           },
           {
             name: "眼科学见习",
@@ -2881,8 +3063,8 @@ export const scheduleData = [
             name: "麻醉学见习",
             weeks: [12],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "童飞｜中心静脉穿刺置管，局部麻醉与神经阻滞见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心试室3", weeks: {} }
           },
           {
             name: "麻醉学见习",
@@ -2926,10 +3108,17 @@ export const scheduleData = [
           },
           {
             name: "眼科学见习",
-            weeks: [12, 14],
+            weeks: [14],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "眼科学见习",
+            weeks: [12],
+            group: "6班B组",
+            note: { default: "马俊杰｜眼科检查", weeks: {} },
+            location: { default: "5号楼12楼512病区医患沟通室", weeks: {} }
           },
           {
             name: "眼科学见习",
@@ -2956,8 +3145,8 @@ export const scheduleData = [
             name: "麻醉学见习",
             weeks: [12],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "童飞｜中心静脉穿刺置管，局部麻醉与神经阻滞见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心试室3", weeks: {} }
           },
           {
             name: "麻醉学见习",
