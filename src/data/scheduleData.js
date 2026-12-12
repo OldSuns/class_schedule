@@ -416,10 +416,17 @@ export const scheduleData = [
           },
           {
             name: "外科学见习",
-            weeks: [14, 17],
+            weeks: [17],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学见习",
+            weeks: [14],
+            group: "6班B组",
+            note: { default: "郑华｜骨科疾病见习", weeks: {} },
+            location: { default: "6号楼10楼610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -526,10 +533,17 @@ export const scheduleData = [
           },
           {
             name: "外科学见习",
-            weeks: [14, 17],
+            weeks: [17],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学见习",
+            weeks: [14],
+            group: "6班B组",
+            note: { default: "郑华｜骨科疾病见习", weeks: {} },
+            location: { default: "6号楼10楼610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -636,10 +650,17 @@ export const scheduleData = [
           },
           {
             name: "外科学见习",
-            weeks: [14, 17],
+            weeks: [17],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学见习",
+            weeks: [14],
+            group: "6班B组",
+            note: { default: "郑华｜骨科疾病见习", weeks: {} },
+            location: { default: "6号楼10楼610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -676,10 +697,17 @@ export const scheduleData = [
           },
           {
             name: "外科学见习",
-            weeks: [14, 17],
+            weeks: [17],
             group: "6班B组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学见习",
+            weeks: [14],
+            group: "6班B组",
+            note: { default: "郑华｜骨科疾病见习", weeks: {} },
+            location: { default: "6号楼10楼610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -838,10 +866,17 @@ export const scheduleData = [
         courses: [
           {
             name: "外科学A(Ⅱ)",
-            weeks: [14, 15],
+            weeks: [15],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学A(Ⅱ)",
+            weeks: [14],
+            group: null,
+            note: { default: "陆骞｜颈、腰椎退行性疾病，骨肿瘤", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "外科学A(Ⅱ)",
@@ -892,10 +927,17 @@ export const scheduleData = [
         courses: [
           {
             name: "外科学A(Ⅱ)",
-            weeks: [14, 15],
+            weeks: [15],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "外科学A(Ⅱ)",
+            weeks: [14],
+            group: null,
+            note: { default: "陆骞｜颈、腰椎退行性疾病，骨肿瘤", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "外科学A(Ⅱ)",
@@ -986,10 +1028,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [14, 16, 17],
+            weeks: [16, 17],
             group: "7班D组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "应霁远｜内分泌科见习3", weeks: {} },
+            location: { default: "6号楼7楼607病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1016,8 +1065,8 @@ export const scheduleData = [
             name: "外科学见习",
             weeks: [14],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "王国荣｜骨科疾病见习", weeks: {} },
+            location: { default: "6号楼10楼610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -1058,8 +1107,8 @@ export const scheduleData = [
             name: "麻醉学见习",
             weeks: [14],
             group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "胡永贺｜中心静脉穿刺置管，局部麻醉与神经阻滞见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心AHA培训室", weeks: {} }
           },
           {
             name: "麻醉学见习",
@@ -1103,10 +1152,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [14, 16, 17],
+            weeks: [16, 17],
             group: "7班D组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "应霁远｜内分泌科见习3", weeks: {} },
+            location: { default: "6号楼7楼607病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1133,8 +1189,8 @@ export const scheduleData = [
             name: "外科学见习",
             weeks: [14],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "王国荣｜骨科疾病见习", weeks: {} },
+            location: { default: "6号楼10楼610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -1175,8 +1231,8 @@ export const scheduleData = [
             name: "麻醉学见习",
             weeks: [14],
             group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "胡永贺｜中心静脉穿刺置管，局部麻醉与神经阻滞见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心AHA培训室", weeks: {} }
           },
           {
             name: "麻醉学见习",
@@ -1220,10 +1276,17 @@ export const scheduleData = [
           },
           {
             name: "内科学见习",
-            weeks: [14, 16, 17],
+            weeks: [16, 17],
             group: "7班D组",
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "应霁远｜内分泌科见习3", weeks: {} },
+            location: { default: "6号楼7楼607病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1250,8 +1313,8 @@ export const scheduleData = [
             name: "外科学见习",
             weeks: [14],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "王国荣｜骨科疾病见习", weeks: {} },
+            location: { default: "6号楼10楼610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -1292,8 +1355,8 @@ export const scheduleData = [
             name: "麻醉学见习",
             weeks: [14],
             group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "胡永贺｜中心静脉穿刺置管，局部麻醉与神经阻滞见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心AHA培训室", weeks: {} }
           },
           {
             name: "麻醉学见习",
@@ -1311,8 +1374,8 @@ export const scheduleData = [
             name: "外科学见习",
             weeks: [14],
             group: "7班C组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "王国荣｜骨科疾病见习", weeks: {} },
+            location: { default: "6号楼10楼610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -1353,8 +1416,8 @@ export const scheduleData = [
             name: "麻醉学见习",
             weeks: [14],
             group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "胡永贺｜中心静脉穿刺置管，局部麻醉与神经阻滞见习课", weeks: {} },
+            location: { default: "11号楼2楼医学模拟中心AHA培训室", weeks: {} }
           },
           {
             name: "麻醉学见习",
@@ -1391,10 +1454,17 @@ export const scheduleData = [
         courses: [
           {
             name: "内科学A(Ⅱ)",
-            weeks: [2, 14],
+            weeks: [2],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学A(Ⅱ)",
+            weeks: [14],
+            group: null,
+            note: { default: "曹丹｜淋巴瘤、再障", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "内科学A(Ⅱ)",
@@ -1431,10 +1501,17 @@ export const scheduleData = [
         courses: [
           {
             name: "内科学A(Ⅱ)",
-            weeks: [2, 14],
+            weeks: [2],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学A(Ⅱ)",
+            weeks: [14],
+            group: null,
+            note: { default: "曹丹｜淋巴瘤、再障", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "内科学A(Ⅱ)",
@@ -1471,10 +1548,17 @@ export const scheduleData = [
         courses: [
           {
             name: "内科学A(Ⅱ)",
-            weeks: [2, 14],
+            weeks: [2],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
+          },
+          {
+            name: "内科学A(Ⅱ)",
+            weeks: [14],
+            group: null,
+            note: { default: "曹丹｜淋巴瘤、再障", weeks: {} },
+            location: { default: "1楼教室", weeks: {} }
           },
           {
             name: "内科学A(Ⅱ)",
@@ -1881,8 +1965,8 @@ export const scheduleData = [
             name: "内科学见习",
             weeks: [14],
             group: "6班A组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "张燕｜血液科见习2", weeks: {} },
+            location: { default: "8号楼17楼817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1998,8 +2082,8 @@ export const scheduleData = [
             name: "内科学见习",
             weeks: [14],
             group: "6班A组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "张燕｜血液科见习2", weeks: {} },
+            location: { default: "8号楼17楼817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -2129,8 +2213,8 @@ export const scheduleData = [
             name: "内科学见习",
             weeks: [14],
             group: "6班A组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "张燕｜血液科见习2", weeks: {} },
+            location: { default: "8号楼17楼817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -2310,7 +2394,7 @@ export const scheduleData = [
           },
           {
             name: "形势与政策",
-            weeks: [14, 15],
+            weeks: [15],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
@@ -2399,7 +2483,7 @@ export const scheduleData = [
           },
           {
             name: "形势与政策",
-            weeks: [14, 15],
+            weeks: [15],
             group: null,
             note: { default: "", weeks: {} },
             location: { default: "未排地点", weeks: {} }
@@ -2473,13 +2557,6 @@ export const scheduleData = [
         period: 8,
         courses: [
           {
-            name: "大学生就业指导A",
-            weeks: [14],
-            group: null,
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
-          },
-          {
             name: "精神病学",
             weeks: [2],
             group: null,
@@ -2547,13 +2624,6 @@ export const scheduleData = [
       {
         period: 9,
         courses: [
-          {
-            name: "大学生就业指导A",
-            weeks: [14],
-            group: null,
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
-          },
           {
             name: "外科学见习",
             weeks: [16],
@@ -2801,9 +2871,16 @@ export const scheduleData = [
           {
             name: "精神病学见习",
             weeks: [14],
-            group: "7班C、D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            group: "6班B组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜在11号楼北门的停车场8:20集体乘中巴车去第三人民医院，上下午均见习，中午不回，请带好充电宝、学习用品、水、纸巾等物品", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
+          },
+          {
+            name: "精神病学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜在11号楼北门的停车场8:20集体乘中巴车去第三人民医院，上下午均见习，中午不回，请带好充电宝、学习用品、水、纸巾等物品", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
           }
         ]
       },
@@ -2869,9 +2946,16 @@ export const scheduleData = [
           {
             name: "精神病学见习",
             weeks: [14],
-            group: "7班C、D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            group: "6班B组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜在11号楼北门的停车场8:20集体乘中巴车去第三人民医院，上下午均见习，中午不回，请带好充电宝、学习用品、水、纸巾等物品", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
+          },
+          {
+            name: "精神病学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜在11号楼北门的停车场8:20集体乘中巴车去第三人民医院，上下午均见习，中午不回，请带好充电宝、学习用品、水、纸巾等物品", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
           }
         ]
       },
@@ -2923,9 +3007,16 @@ export const scheduleData = [
           {
             name: "精神病学见习",
             weeks: [14],
-            group: "7班C、D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            group: "6班B组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜在11号楼北门的停车场8:20集体乘中巴车去第三人民医院，上下午均见习，中午不回，请带好充电宝、学习用品、水、纸巾等物品", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
+          },
+          {
+            name: "精神病学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜在11号楼北门的停车场8:20集体乘中巴车去第三人民医院，上下午均见习，中午不回，请带好充电宝、学习用品、水、纸巾等物品", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
           }
         ]
       },
@@ -2942,9 +3033,16 @@ export const scheduleData = [
           {
             name: "精神病学见习",
             weeks: [14],
-            group: "7班C、D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            group: "6班B组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜在11号楼北门的停车场8:20集体乘中巴车去第三人民医院，上下午均见习，中午不回，请带好充电宝、学习用品、水、纸巾等物品", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
+          },
+          {
+            name: "精神病学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜在11号楼北门的停车场8:20集体乘中巴车去第三人民医院，上下午均见习，中午不回，请带好充电宝、学习用品、水、纸巾等物品", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
           }
         ]
       },
@@ -3002,13 +3100,6 @@ export const scheduleData = [
           },
           {
             name: "眼科学见习",
-            weeks: [14],
-            group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
-          },
-          {
-            name: "眼科学见习",
             weeks: [12],
             group: "6班B组",
             note: { default: "马俊杰｜眼科检查", weeks: {} },
@@ -3052,9 +3143,16 @@ export const scheduleData = [
           {
             name: "精神病学见习",
             weeks: [14],
-            group: "7班C、D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            group: "6班B组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜中午不回来，下午回来上车地点问驾驶员，驾驶员电话和中巴车车牌号码于12月17日会在群里告知", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
+          },
+          {
+            name: "精神病学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜中午不回来，下午回来上车地点问驾驶员，驾驶员电话和中巴车车牌号码于12月17日会在群里告知", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
           }
         ]
       },
@@ -3112,13 +3210,6 @@ export const scheduleData = [
           },
           {
             name: "眼科学见习",
-            weeks: [14],
-            group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
-          },
-          {
-            name: "眼科学见习",
             weeks: [12],
             group: "6班B组",
             note: { default: "马俊杰｜眼科检查", weeks: {} },
@@ -3162,9 +3253,16 @@ export const scheduleData = [
           {
             name: "精神病学见习",
             weeks: [14],
-            group: "7班C、D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            group: "6班B组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜中午不回来，下午回来上车地点问驾驶员，驾驶员电话和中巴车车牌号码于12月17日会在群里告知", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
+          },
+          {
+            name: "精神病学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜中午不回来，下午回来上车地点问驾驶员，驾驶员电话和中巴车车牌号码于12月17日会在群里告知", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
           }
         ]
       },
@@ -3222,13 +3320,6 @@ export const scheduleData = [
           },
           {
             name: "眼科学见习",
-            weeks: [14],
-            group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
-          },
-          {
-            name: "眼科学见习",
             weeks: [12],
             group: "6班B组",
             note: { default: "马俊杰｜眼科检查", weeks: {} },
@@ -3272,9 +3363,16 @@ export const scheduleData = [
           {
             name: "精神病学见习",
             weeks: [14],
-            group: "7班C、D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            group: "6班B组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜中午不回来，下午回来上车地点问驾驶员，驾驶员电话和中巴车车牌号码于12月17日会在群里告知", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
+          },
+          {
+            name: "精神病学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜中午不回来，下午回来上车地点问驾驶员，驾驶员电话和中巴车车牌号码于12月17日会在群里告知", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
           }
         ]
       },
@@ -3304,13 +3402,6 @@ export const scheduleData = [
           },
           {
             name: "眼科学见习",
-            weeks: [14],
-            group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
-          },
-          {
-            name: "眼科学见习",
             weeks: [12],
             group: "6班B组",
             note: { default: "马俊杰｜眼科检查", weeks: {} },
@@ -3354,9 +3445,16 @@ export const scheduleData = [
           {
             name: "精神病学见习",
             weeks: [14],
-            group: "7班C、D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            group: "6班B组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜中午不回来，下午回来上车地点问驾驶员，驾驶员电话和中巴车车牌号码于12月17日会在群里告知", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
+          },
+          {
+            name: "精神病学见习",
+            weeks: [14],
+            group: "7班D组",
+            note: { default: "孙枞昊（18705722592）、那万秋（13355725341）｜抑郁障碍、焦虑障碍、强迫障碍、痴呆、精神分裂症、双相障碍等相关疾病的症状学、精神检查等｜中午不回来，下午回来上车地点问驾驶员，驾驶员电话和中巴车车牌号码于12月17日会在群里告知", weeks: {} },
+            location: { default: "湖州市第三人民医院精神科病房", weeks: {} }
           }
         ]
       },
