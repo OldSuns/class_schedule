@@ -32,7 +32,7 @@ const BottomNavigation = ({ activeTab, onTabChange }) => (
     <div
       className="mx-auto flex h-16 max-w-[430px] items-center gap-1 rounded-[28px] p-1.5 pointer-events-auto"
       style={{
-        backgroundColor: "rgba(255, 251, 254, 0.95)",
+        backgroundColor: "var(--nav-surface)",
         boxShadow: "0 -2px 12px rgba(0, 0, 0, 0.08)"
       }}
     >

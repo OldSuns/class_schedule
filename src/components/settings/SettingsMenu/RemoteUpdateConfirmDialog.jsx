@@ -32,8 +32,7 @@ const RemoteUpdateConfirmDialog = ({ isOpen, onCancel, onConfirm }) => (
             </button>
             <button
               onClick={onConfirm}
-              className="flex-1 px-4 py-2.5 rounded-xl font-semibold text-sm transition-colors"
-              style={{ backgroundColor: "#6750A4", color: "#FFFFFF" }}
+              className="flex-1 px-4 py-2.5 rounded-xl font-semibold text-sm transition-colors bg-primary text-primary-on-primary"
             >
               应用更新
             </button>

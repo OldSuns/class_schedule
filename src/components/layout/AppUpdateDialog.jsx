@@ -64,7 +64,7 @@ const AppUpdateDialog = ({
               <button
                 type="button"
                 onClick={onLater}
-                className="rounded-full bg-secondary-container px-4 py-3 text-sm font-bold text-on-secondary-container"
+                className="rounded-full bg-secondary-container px-4 py-3 text-sm font-bold text-secondary-on-container"
               >
                 稍后
               </button>

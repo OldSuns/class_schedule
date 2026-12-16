@@ -11,13 +11,35 @@ const applyThemeClass = (theme) => {
   document.documentElement.classList.add(`theme-${theme}`);
 };
 
+const readCachedTheme = () => {
+  const fromStorage = storage.getItemSync(STORAGE_KEYS.THEME);
+  if (isValidTheme(fromStorage)) return fromStorage;
+  try {
+    const cached =
+      typeof localStorage !== "undefined"
+        ? localStorage.getItem(STORAGE_KEYS.THEME)
+        : null;
+    return isValidTheme(cached) ? cached : null;
+  } catch {
+    return null;
+  }
+};
+
+const writeCachedTheme = (theme) => {
+  try {
+    if (typeof localStorage !== "undefined") {
+      localStorage.setItem(STORAGE_KEYS.THEME, theme);
+    }
+  } catch {
+    // ignore storage errors in restricted WebViews
+  }
+};
+
 /**
  * 管理主题切换（M3 / 简约）
  */
 export const useTheme = () => {
-  const initialTheme =
-    storage.getItemSync(STORAGE_KEYS.THEME) || THEMES.M3;
-  const validInitialTheme = isValidTheme(initialTheme) ? initialTheme : THEMES.M3;
+  const validInitialTheme = readCachedTheme() || THEMES.M3;
 
   const [theme, setTheme] = useState(validInitialTheme);
   const [isLoaded, setIsLoaded] = useState(false);
@@ -32,7 +54,10 @@ export const useTheme = () => {
 
       if (!hasUserChangedThemeRef.current && isValidTheme(saved)) {
         setTheme(saved);
+        writeCachedTheme(saved);
       } else if (!saved && !hasUserChangedThemeRef.current) {
+        setTheme(THEMES.M3);
+        writeCachedTheme(THEMES.M3);
         await storage.setItem(STORAGE_KEYS.THEME, THEMES.M3);
       }
       if (!cancelled) {
@@ -49,6 +74,7 @@ export const useTheme = () => {
 
   useEffect(() => {
     if (!isLoaded) return;
+    writeCachedTheme(theme);
     storage.setItem(STORAGE_KEYS.THEME, theme);
   }, [theme, isLoaded]);
 

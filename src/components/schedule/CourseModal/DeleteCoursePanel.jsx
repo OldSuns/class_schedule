@@ -39,7 +39,7 @@ const DeleteCoursePanel = ({
       <button
         type="button"
         onClick={onConfirm}
-        className="px-4 py-1.5 text-xs font-semibold bg-error text-on-primary rounded-pill"
+        className="px-4 py-1.5 text-xs font-semibold bg-error text-primary-on-primary rounded-pill"
       >
         确认删除
       </button>

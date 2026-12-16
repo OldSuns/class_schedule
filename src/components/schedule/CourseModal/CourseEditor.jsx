@@ -347,8 +347,8 @@ const CourseEditor = ({
                   className="py-2 rounded-xl text-sm font-semibold transition-colors"
                   style={
                     isSelected
-                      ? { backgroundColor: "#EADDFF", color: "#21005D" }
-                      : { backgroundColor: "#F3EDF7", color: "#1D192B" }
+                      ? { backgroundColor: "var(--primary-container)", color: "var(--on-primary-container)" }
+                      : { backgroundColor: "var(--surface-mid)", color: "var(--on-surface)" }
                   }
                 >
                   {option.label}
@@ -423,7 +423,7 @@ const CourseEditor = ({
             <div className="text-xs font-semibold mb-2 text-on-surface-variant">
               作用节次
               {hasPeriodVariation && normalizedSelectedWeeks.length > 0 && (
-                <span className="ml-1 text-purple-600">（已过滤到选中周的共同节次）</span>
+                <span className="ml-1 text-primary">（已过滤到选中周的共同节次）</span>
               )}
             </div>
             <WeekMultiSelect
@@ -447,7 +447,7 @@ const CourseEditor = ({
           <button
             type="button"
             onClick={handleSave}
-            className="px-5 py-1.5 rounded-pill text-xs font-semibold transition-colors bg-primary text-on-primary"
+            className="px-5 py-1.5 rounded-pill text-xs font-semibold transition-colors bg-primary text-primary-on-primary"
           >
             保存
           </button>

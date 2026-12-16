@@ -52,13 +52,6 @@ const WeekMultiSelect = ({
                 ? "opacity-30 cursor-not-allowed"
                 : "cursor-pointer active:scale-95"
             }`}
-            style={
-              isSelected
-                ? { backgroundColor: "#6750A4", color: "#FFFFFF" }
-                : isDisabled
-                ? { backgroundColor: "#E8DEF8", color: "#1D192B", opacity: 0.3 }
-                : { backgroundColor: "#E8DEF8", color: "#1D192B" }
-            }
           >
             {week}
           </button>

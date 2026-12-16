@@ -54,7 +54,7 @@ export default {
         "pill": "9999px",
       },
       boxShadow: {
-        "elev2": "0 1px 2px 0 rgba(103,80,164,0.05), 0 2px 4px 0 rgba(103,80,164,0.03)",
+        "elev2": "var(--elev2-shadow)",
         "elevated": "0 2px 6px -2px rgba(0,0,0,0.04), 0 1px 3px -1px rgba(0,0,0,0.02)",
       },
       fontFamily: {

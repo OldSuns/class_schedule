@@ -526,7 +526,7 @@ const ExamEditorSheet = ({ editor, onSave, onClose }) => {
           </button>
           <button
             type="submit"
-            className="rounded-pill bg-primary px-5 py-2 text-sm font-bold text-on-primary"
+            className="rounded-pill bg-primary px-5 py-2 text-sm font-bold text-primary-on-primary"
           >
             保存
           </button>
@@ -646,7 +646,7 @@ const ExamPage = ({ currentWeek, now }) => {
               className="rounded-[26px] p-[18px] text-primary-on-primary"
               style={{
                 backgroundColor: "var(--primary)",
-                boxShadow: "0 8px 18px rgba(103, 80, 164, 0.15)"
+                boxShadow: "0 8px 18px var(--primary-shadow)"
               }}
             >
               <div className="flex items-center justify-between gap-3">
