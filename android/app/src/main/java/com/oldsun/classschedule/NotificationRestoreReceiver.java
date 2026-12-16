@@ -8,6 +8,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Build;
+import android.os.UserManager;
 import android.util.Log;
 import java.util.List;
 import org.json.JSONArray;
@@ -21,12 +22,12 @@ public class NotificationRestoreReceiver extends BroadcastReceiver {
     private static final String DEFAULT_CHANNEL_ID = "course-reminders";
     private static final String DEFAULT_CHANNEL_NAME = "课程提醒";
     private static final String DEFAULT_CHANNEL_DESC = "上课前提醒";
-    private static final long RECOVER_PAST_DELAY_MS = 15_000L;
 
     @Override
     public void onReceive(Context context, Intent intent) {
+        UserManager userManager = (UserManager) context.getSystemService(Context.USER_SERVICE);
+        if (userManager != null && !userManager.isUserUnlocked()) return;
         if (!SummerScheduleMigration.ensureMigrated(context)) return;
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return;
 
         AlarmClockStorage storage = new AlarmClockStorage(context);
         AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
@@ -55,10 +56,7 @@ public class NotificationRestoreReceiver extends BroadcastReceiver {
             if (id == Integer.MIN_VALUE) continue;
 
             long at = item.optLong("at", -1L);
-            if (at <= 0) continue;
-            if (at <= now) {
-                at = now + RECOVER_PAST_DELAY_MS;
-            }
+            if (at <= now) continue;
 
             String channelId = item.optString("channelId", DEFAULT_CHANNEL_ID);
             ensureNotificationChannel(context, channelId);

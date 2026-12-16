@@ -32,6 +32,9 @@ const LEGACY_GROUP_VALUES = new Set(["A", "B"]);
 const isSelectableGroupType = (group) =>
   SELECTABLE_GROUP_TYPES.includes(group);
 
+const isPermissionDeniedReason = (reason) =>
+  reason === "permission-denied" || reason === "notification-permission-denied";
+
 const getMsUntilNextDailyReconcile = () => {
   const now = new Date();
   const next = new Date(now);
@@ -184,7 +187,7 @@ export const useNotifications = (semesterStartDate, scheduleData) => {
           previousSnapshot
         });
 
-        if (result.reason === "permission-denied") {
+        if (isPermissionDeniedReason(result.reason)) {
           if (showMessage) {
             setStatusMessage("请在系统设置中允许通知权限");
           }
@@ -359,7 +362,7 @@ export const useNotifications = (semesterStartDate, scheduleData) => {
         scheduleData,
         leadMinutes
       });
-      if (result.reason === "permission-denied") {
+      if (isPermissionDeniedReason(result.reason)) {
         setStatusMessage("请在系统设置中允许通知权限");
       } else if (result.reason === "unsupported") {
         setStatusMessage("通知仅支持 Android 设备");

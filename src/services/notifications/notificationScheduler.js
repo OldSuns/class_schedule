@@ -4,6 +4,7 @@ import * as storage from "../../../storage";
 import {
   DEFAULT_NOTIFICATION_LEAD_MINUTES,
   NOTIFICATION_LEAD_MINUTE_OPTIONS,
+  SECTION_LAST_PERIODS,
   STORAGE_KEYS
 } from "../../config/constants";
 import { scheduleData as defaultScheduleData } from "../../data/scheduleData";
@@ -216,6 +217,7 @@ const buildDayCourseBlocks = ({
 
     let end = period;
     while (end + 1 <= 13) {
+      if (SECTION_LAST_PERIODS.includes(end)) break;
       const next = periodMap.get(end + 1);
       if (!next) break;
       if (next.key !== entry.key) break;

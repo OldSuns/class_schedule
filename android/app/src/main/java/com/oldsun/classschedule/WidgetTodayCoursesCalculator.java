@@ -347,9 +347,18 @@ final class WidgetTodayCoursesCalculator {
                 return nowMillis + SCHEDULE_MIN_DELAY_MS;
             }
 
-            // Only do minute ticks for the first upcoming class within threshold window.
+            // Schedule a wake-up at the start of the 30-minute countdown window,
+            // then tick once per minute until class starts.
             // For ongoing classes we only refresh at the end time.
-            if (!first.ongoing && diff <= COUNTDOWN_REFRESH_THRESHOLD_MS) {
+            if (!first.ongoing) {
+                if (diff > COUNTDOWN_REFRESH_THRESHOLD_MS) {
+                    long countdownStart =
+                        (trigger - COUNTDOWN_REFRESH_THRESHOLD_MS) + SCHEDULE_MIN_DELAY_MS;
+                    if (countdownStart <= nowMillis) {
+                        return nowMillis + SCHEDULE_MIN_DELAY_MS;
+                    }
+                    return countdownStart;
+                }
                 long nextMinute = ((nowMillis / MINUTE_MS) + 1L) * MINUTE_MS;
                 long next = nextMinute + SCHEDULE_MIN_DELAY_MS;
                 if (next > triggerWithDelay) {
@@ -540,6 +549,10 @@ final class WidgetTodayCoursesCalculator {
         return result;
     }
 
+    private static boolean isSectionLastPeriod(int period) {
+        return period == 5 || period == 10;
+    }
+
     private static List<CourseBlock> buildCourseBlocks(
         Map<Integer, PeriodMatch> periodMatchMap,
         long nowMillis,
@@ -566,6 +579,7 @@ final class WidgetTodayCoursesCalculator {
 
             int end = period;
             while (end + 1 <= maxPeriod) {
+                if (isSectionLastPeriod(end)) break;
                 PeriodMatch next = periodMatchMap.get(end + 1);
                 if (next == null) break;
                 if (!match.key.equals(next.key)) break;
