@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-18",
   "schedule": [
     {
       "day": "Monday",
@@ -699,7 +699,6 @@
             {
               "name": "内科学见习",
               "weeks": [
-                15,
                 16
               ],
               "group": "7班C组",
@@ -709,6 +708,21 @@
               },
               "location": {
                 "default": "未排地点",
+                "weeks": {}
+              }
+            },
+            {
+              "name": "内科学见习",
+              "weeks": [
+                15
+              ],
+              "group": "7班C组",
+              "note": {
+                "default": "张燕｜血液科见习1",
+                "weeks": {}
+              },
+              "location": {
+                "default": "8号楼17楼817病区示教室",
                 "weeks": {}
               }
             },
@@ -945,7 +959,6 @@
             {
               "name": "内科学见习",
               "weeks": [
-                15,
                 16
               ],
               "group": "7班C组",
@@ -955,6 +968,21 @@
               },
               "location": {
                 "default": "未排地点",
+                "weeks": {}
+              }
+            },
+            {
+              "name": "内科学见习",
+              "weeks": [
+                15
+              ],
+              "group": "7班C组",
+              "note": {
+                "default": "张燕｜血液科见习1",
+                "weeks": {}
+              },
+              "location": {
+                "default": "8号楼17楼817病区示教室",
                 "weeks": {}
               }
             },
@@ -1191,7 +1219,6 @@
             {
               "name": "内科学见习",
               "weeks": [
-                15,
                 16
               ],
               "group": "7班C组",
@@ -1201,6 +1228,21 @@
               },
               "location": {
                 "default": "未排地点",
+                "weeks": {}
+              }
+            },
+            {
+              "name": "内科学见习",
+              "weeks": [
+                15
+              ],
+              "group": "7班C组",
+              "note": {
+                "default": "张燕｜血液科见习1",
+                "weeks": {}
+              },
+              "location": {
+                "default": "8号楼17楼817病区示教室",
                 "weeks": {}
               }
             },
@@ -1762,11 +1804,11 @@
               ],
               "group": null,
               "note": {
-                "default": "",
+                "default": "朱根锐｜骨与关节化脓性感染，骨与关节结核",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "1楼教室",
                 "weeks": {}
               }
             },
@@ -1887,11 +1929,11 @@
               ],
               "group": null,
               "note": {
-                "default": "",
+                "default": "朱根锐｜骨与关节化脓性感染，骨与关节结核",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "1楼教室",
                 "weeks": {}
               }
             },
@@ -2198,11 +2240,11 @@
               ],
               "group": "7班D组",
               "note": {
-                "default": "",
+                "default": "朱根锐｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "6号楼10楼610B病区示教室",
                 "weeks": {}
               }
             },
@@ -2459,11 +2501,11 @@
               ],
               "group": "7班D组",
               "note": {
-                "default": "",
+                "default": "朱根锐｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "6号楼10楼610B病区示教室",
                 "weeks": {}
               }
             },
@@ -2720,11 +2762,11 @@
               ],
               "group": "7班D组",
               "note": {
-                "default": "",
+                "default": "朱根锐｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "6号楼10楼610B病区示教室",
                 "weeks": {}
               }
             },
@@ -2845,11 +2887,11 @@
               ],
               "group": "7班D组",
               "note": {
-                "default": "",
+                "default": "朱根锐｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "6号楼10楼610B病区示教室",
                 "weeks": {}
               }
             },
@@ -4094,7 +4136,6 @@
             {
               "name": "内科学见习",
               "weeks": [
-                15,
                 16
               ],
               "group": "6班B组",
@@ -4104,6 +4145,21 @@
               },
               "location": {
                 "default": "未排地点",
+                "weeks": {}
+              }
+            },
+            {
+              "name": "内科学见习",
+              "weeks": [
+                15
+              ],
+              "group": "6班B组",
+              "note": {
+                "default": "张燕｜血液科见习1",
+                "weeks": {}
+              },
+              "location": {
+                "default": "8号楼17楼817病区示教室",
                 "weeks": {}
               }
             },
@@ -4340,7 +4396,6 @@
             {
               "name": "内科学见习",
               "weeks": [
-                15,
                 16
               ],
               "group": "6班B组",
@@ -4350,6 +4405,21 @@
               },
               "location": {
                 "default": "未排地点",
+                "weeks": {}
+              }
+            },
+            {
+              "name": "内科学见习",
+              "weeks": [
+                15
+              ],
+              "group": "6班B组",
+              "note": {
+                "default": "张燕｜血液科见习1",
+                "weeks": {}
+              },
+              "location": {
+                "default": "8号楼17楼817病区示教室",
                 "weeks": {}
               }
             },
@@ -4616,7 +4686,6 @@
             {
               "name": "内科学见习",
               "weeks": [
-                15,
                 16
               ],
               "group": "6班B组",
@@ -4626,6 +4695,21 @@
               },
               "location": {
                 "default": "未排地点",
+                "weeks": {}
+              }
+            },
+            {
+              "name": "内科学见习",
+              "weeks": [
+                15
+              ],
+              "group": "6班B组",
+              "note": {
+                "default": "张燕｜血液科见习1",
+                "weeks": {}
+              },
+              "location": {
+                "default": "8号楼17楼817病区示教室",
                 "weeks": {}
               }
             },
@@ -4900,21 +4984,6 @@
               }
             },
             {
-              "name": "形势与政策",
-              "weeks": [
-                15
-              ],
-              "group": null,
-              "note": {
-                "default": "",
-                "weeks": {}
-              },
-              "location": {
-                "default": "未排地点",
-                "weeks": {}
-              }
-            },
-            {
               "name": "精神病学",
               "weeks": [
                 2
@@ -5081,21 +5150,6 @@
               },
               "location": {
                 "default": "1楼教室",
-                "weeks": {}
-              }
-            },
-            {
-              "name": "形势与政策",
-              "weeks": [
-                15
-              ],
-              "group": null,
-              "note": {
-                "default": "",
-                "weeks": {}
-              },
-              "location": {
-                "default": "未排地点",
                 "weeks": {}
               }
             },
@@ -5549,11 +5603,11 @@
               ],
               "group": null,
               "note": {
-                "default": "",
+                "default": "董晓辉｜出血性疾病概述、紫癜性疾病",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "1楼教室",
                 "weeks": {}
               }
             },
@@ -5719,11 +5773,11 @@
               ],
               "group": null,
               "note": {
-                "default": "",
+                "default": "董晓辉｜出血性疾病概述、紫癜性疾病",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "1楼教室",
                 "weeks": {}
               }
             },
@@ -6309,11 +6363,11 @@
               ],
               "group": "7班C组",
               "note": {
-                "default": "",
+                "default": "王雍立｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "6号楼10楼610B病区示教室",
                 "weeks": {}
               }
             },
@@ -6539,11 +6593,11 @@
               ],
               "group": "7班C组",
               "note": {
-                "default": "",
+                "default": "王雍立｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "6号楼10楼610B病区示教室",
                 "weeks": {}
               }
             },
@@ -6769,11 +6823,11 @@
               ],
               "group": "7班C组",
               "note": {
-                "default": "",
+                "default": "王雍立｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "6号楼10楼610B病区示教室",
                 "weeks": {}
               }
             },
@@ -6939,11 +6993,11 @@
               ],
               "group": "7班C组",
               "note": {
-                "default": "",
+                "default": "王雍立｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "6号楼10楼610B病区示教室",
                 "weeks": {}
               }
             },
