@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-31",
   "schedule": [
     {
       "day": "Monday",
@@ -896,11 +896,11 @@
               ],
               "group": "6班B组",
               "note": {
-                "default": "",
+                "default": "郑华｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "1期6号楼10楼的610B病区示教室",
                 "weeks": {}
               }
             },
@@ -1156,11 +1156,11 @@
               ],
               "group": "6班B组",
               "note": {
-                "default": "",
+                "default": "郑华｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "1期6号楼10楼的610B病区示教室",
                 "weeks": {}
               }
             },
@@ -1416,11 +1416,11 @@
               ],
               "group": "6班B组",
               "note": {
-                "default": "",
+                "default": "郑华｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "1期6号楼10楼的610B病区示教室",
                 "weeks": {}
               }
             },
@@ -1511,11 +1511,11 @@
               ],
               "group": "6班B组",
               "note": {
-                "default": "",
+                "default": "郑华｜骨科疾病见习",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "1期6号楼10楼的610B病区示教室",
                 "weeks": {}
               }
             },
@@ -2162,11 +2162,11 @@
               ],
               "group": "7班D组",
               "note": {
-                "default": "",
+                "default": "费菊萍｜血液科见习2",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "二期8号楼17楼的817病区示教室",
                 "weeks": {}
               }
             },
@@ -2437,11 +2437,11 @@
               ],
               "group": "7班D组",
               "note": {
-                "default": "",
+                "default": "费菊萍｜血液科见习2",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "二期8号楼17楼的817病区示教室",
                 "weeks": {}
               }
             },
@@ -2712,11 +2712,11 @@
               ],
               "group": "7班D组",
               "note": {
-                "default": "",
+                "default": "费菊萍｜血液科见习2",
                 "weeks": {}
               },
               "location": {
-                "default": "未排地点",
+                "default": "二期8号楼17楼的817病区示教室",
                 "weeks": {}
               }
             },

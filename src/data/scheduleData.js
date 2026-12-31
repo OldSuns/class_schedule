@@ -439,8 +439,8 @@ export const scheduleData = [
             name: "外科学见习",
             weeks: [17],
             group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "郑华｜骨科疾病见习", weeks: {} },
+            location: { default: "1期6号楼10楼的610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -563,8 +563,8 @@ export const scheduleData = [
             name: "外科学见习",
             weeks: [17],
             group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "郑华｜骨科疾病见习", weeks: {} },
+            location: { default: "1期6号楼10楼的610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -687,8 +687,8 @@ export const scheduleData = [
             name: "外科学见习",
             weeks: [17],
             group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "郑华｜骨科疾病见习", weeks: {} },
+            location: { default: "1期6号楼10楼的610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -734,8 +734,8 @@ export const scheduleData = [
             name: "外科学见习",
             weeks: [17],
             group: "6班B组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "郑华｜骨科疾病见习", weeks: {} },
+            location: { default: "1期6号楼10楼的610B病区示教室", weeks: {} }
           },
           {
             name: "外科学见习",
@@ -1065,8 +1065,8 @@ export const scheduleData = [
             name: "内科学见习",
             weeks: [17],
             group: "7班D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "费菊萍｜血液科见习2", weeks: {} },
+            location: { default: "二期8号楼17楼的817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1196,8 +1196,8 @@ export const scheduleData = [
             name: "内科学见习",
             weeks: [17],
             group: "7班D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "费菊萍｜血液科见习2", weeks: {} },
+            location: { default: "二期8号楼17楼的817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
@@ -1327,8 +1327,8 @@ export const scheduleData = [
             name: "内科学见习",
             weeks: [17],
             group: "7班D组",
-            note: { default: "", weeks: {} },
-            location: { default: "未排地点", weeks: {} }
+            note: { default: "费菊萍｜血液科见习2", weeks: {} },
+            location: { default: "二期8号楼17楼的817病区示教室", weeks: {} }
           },
           {
             name: "内科学见习",
